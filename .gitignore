@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+workspace/
+.pytest_cache/
+.env
+youtube_uploader_mcp.log
+.gitignore copy
+tests copy/

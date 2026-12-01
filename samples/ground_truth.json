@@ -1,0 +1,40 @@
+{
+  "scene_01.png": [
+    {
+      "color": "red",
+      "shape": "circle"
+    },
+    {
+      "color": "blue",
+      "shape": "square"
+    },
+    {
+      "color": "green",
+      "shape": "triangle"
+    }
+  ],
+  "scene_02.png": [
+    {
+      "color": "yellow",
+      "shape": "square"
+    },
+    {
+      "color": "purple",
+      "shape": "circle"
+    }
+  ],
+  "scene_03.png": [
+    {
+      "color": "orange",
+      "shape": "triangle"
+    },
+    {
+      "color": "green",
+      "shape": "square"
+    },
+    {
+      "color": "blue",
+      "shape": "circle"
+    }
+  ]
+}
